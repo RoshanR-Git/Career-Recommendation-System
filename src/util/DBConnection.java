@@ -7,7 +7,7 @@ public class DBConnection
 {
 	private static final String url = "jdbc:mysql://localhost:3306/career_recommendation";
 	private static final String username = "root";
-	private static final String password = "SQLprojects69";
+	private static final String password = "***********";
 	
 	public static Connection getConnection()
 	{
